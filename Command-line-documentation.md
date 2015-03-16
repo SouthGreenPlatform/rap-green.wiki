@@ -42,7 +42,7 @@
         -or reconciled_tree_file
                 The output reconciled tree file (consensus tree, with reductions and losses)
 
-        -stats* gene_tree_file
+        -stats gene_tree_file
                 The output scoring statistic file
 
         -outparalogous
