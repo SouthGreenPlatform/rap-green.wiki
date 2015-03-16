@@ -2,11 +2,15 @@
 
         - RAP-Green v1.0 -
 
-## SYNOPSIS:
+***
+
+### SYNOPSIS:
 
         java -jar RapGreen.jar command args
 
-## OPTIONS:
+***
+
+### OPTIONS:
 
         -g gene_tree_file
                 The input gene tree file
@@ -32,23 +36,23 @@
         -phyloxml gene_tree_phyloxml_file
                 The output tree file (annotated with duplications) in phyloXML format
 
-*-os* species_tree_file
-        The output species tree file (limited to gene tree species)
+        -os species_tree_file
+                The output species tree file (limited to gene tree species)
 
-*-or* reconciled_tree_file
-        The output reconciled tree file (consensus tree, with reductions and losses)
+        -or reconciled_tree_file
+                The output reconciled tree file (consensus tree, with reductions and losses)
 
-*-stats* gene_tree_file
-        The output scoring statistic file
+        -stats* gene_tree_file
+                The output scoring statistic file
 
-*-outparalogous*
-        Add outparalogous informations in stats file.
+        -outparalogous
+                Add outparalogous informations in stats file.
 
-*-gt* gene_threshold
-        The support threshold for gene tree branch collapse (optional, default 80.0)
+        -gt gene_threshold
+                The support threshold for gene tree branch collapse (optional, default 80.0)
 
-*-st* species_threshold
-        The length threshold for species tree branch collapse (optional, default 10.0)
+        -st species_threshold
+                The length threshold for species tree branch collapse (optional, default 10.0)
 
-*-pt* polymorphism_threshold
-        The length depth threshold to deduce to polymorphism, allelism ... (optional, default 0.05)
+        -pt polymorphism_threshold
+                The length depth threshold to deduce to polymorphism, allelism ... (optional, default 0.05)
