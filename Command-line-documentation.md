@@ -1,6 +1,4 @@
-#Description of command line arguments
-
-## NAME:
+### NAME:
 
         - RAP-Green v1.0 -
 
