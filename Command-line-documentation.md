@@ -1,38 +1,38 @@
 #Description of command line arguments
 
-# NAME:
+## NAME:
 
         - RAP-Green v1.0 -
 
-# SYNOPSIS:
+## SYNOPSIS:
 
         java -jar RapGreen.jar command args
 
-# OPTIONS:
+## OPTIONS:
 
-        **-g** gene_tree_file
+        -g gene_tree_file
                 The input gene tree file
 
-*-invert*
-        Activate this option if your taxa identifier is in front of the sequence identifier
+        -invert
+                Activate this option if your taxa identifier is in front of the sequence identifier
 
-*-start* starting_index
-        The starting index (0 default), if the gene tree input is a directory
+        -start starting_index
+                The starting index (0 default), if the gene tree input is a directory
 
-*-end* ending_index
-        The ending exclusive index (directory size default), if the gene tree input is a directory
+        -end ending_index
+                The ending exclusive index (directory size default), if the gene tree input is a directory
 
-*-s* species_tree_file
-        The input species tree file
+        -s species_tree_file
+                The input species tree file
 
-*-og* gene_tree_file
-        The output tree file (annotated with duplications)
+        -og gene_tree_file
+                The output tree file (annotated with duplications)
 
-*-rerooted* gene_tree_file
-        The simple unannotated rerooted gene tree file
+        -rerooted gene_tree_file
+                The simple unannotated rerooted gene tree file
 
-*-phyloxml* gene_tree_phyloxml_file
-        The output tree file (annotated with duplications) in phyloXML format
+        -phyloxml gene_tree_phyloxml_file
+                The output tree file (annotated with duplications) in phyloXML format
 
 *-os* species_tree_file
         The output species tree file (limited to gene tree species)
