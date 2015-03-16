@@ -1,16 +1,16 @@
 #Description of command line arguments
 
-= NAME: =
+# NAME:
 
         - RAP-Green v1.0 -
 
-= SYNOPSIS: =
+# SYNOPSIS:
 
         java -jar RapGreen.jar command args
 
-= OPTIONS: =
+# OPTIONS:
 
-        *-g* gene_tree_file
+        **-g** gene_tree_file
                 The input gene tree file
 
 *-invert*
