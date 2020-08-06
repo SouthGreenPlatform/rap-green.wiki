@@ -1,6 +1,7 @@
-## Step 1: installation of the daemon
+First of all, download the whole package in your working directory:
+git clone https://github.com/SouthGreenPlatform/rap-green.git
 
-* Download
+## Step 1: installation of the daemon
 
 * Compile
 
