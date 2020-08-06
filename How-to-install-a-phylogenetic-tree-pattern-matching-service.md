@@ -12,6 +12,9 @@ The pattern matching daemon is a Java process that load the phylogenetic tree co
 
 `javac rapgreen/*.java`
 
+
+* Prepare your 
+
 ## Step 2: installation of the tree pattern editor
 
 * Download
