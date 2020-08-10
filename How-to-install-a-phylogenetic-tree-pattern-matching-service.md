@@ -14,7 +14,12 @@ The pattern matching daemon is a Java process that load the phylogenetic tree co
 
 
 * Prepare your files, one must contain the phylogenetic tree collection, and one must contain the species tree labeled with internal and terminal taxa.
-    * The phylogenetic tree collection contains one tree per line, composed with the family identifier (any unique label) and the tree in NHX format. NHX [] must hold a ":S=" for the species at the leaves, and a ":D=Y/N" for duplication/speciation nodes (duplication, yes or no). An example is provided in rap-green/example_files/phylo_tree_collection_example.nwk 
+    * The phylogenetic tree collection contains one tree per line, composed with the family identifier (any unique label) and the tree in NHX format. NHX [] must hold a 
+    :S=
+for the species at the leaves, and a 
+    D=Y/N
+for duplication/speciation nodes (duplication, yes or no). An example is provided in:
+    rap-green/example_files/phylo_tree_collection_example.nwk 
 
 ## Step 2: installation of the tree pattern editor
 
