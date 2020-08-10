@@ -12,8 +12,9 @@
 
 ### OPTIONS:
 
--g gene_tree_file
-	The input gene tree file
+`-g gene_tree_file`
+
+	`The input gene tree file`
 
 -invert
 	Activate this option if your taxa identifier is in front of the sequence identifier
