@@ -10,15 +10,12 @@
 
 ***
 
-### OPTIONS:
+### MAIN OPTIONS:
 
         -g gene_tree_file
 
                 The input gene tree file
 
-        -invert
-
-                Activate this option if your taxa identifier is in front of the sequence identifier
 
         -pipe
 
@@ -111,3 +108,11 @@
         -distw distance_weight
 
                 The weight of evolutionary distance in functional orthology scoring (0.0 for maximum weight, 1.0 for no weight, optional, default 0.10)
+
+### LESS USED OPTIONS:
+
+        -invert
+
+                Activate this option if your taxa identifier is in front of the sequence identifier
+
+### DEPRECATED OPTIONS:
