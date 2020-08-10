@@ -16,11 +16,13 @@
 
                 The input gene tree file
 
--invert
-	Activate this option if your taxa identifier is in front of the sequence identifier
+        -invert
 
--pipe
-	Activate this option if your taxa identifier contains pipes instead of underscores
+                Activate this option if your taxa identifier is in front of the sequence identifier
+
+        -pipe
+
+                Activate this option if your taxa identifier contains pipes instead of underscores
 
 -start starting_index
 	The starting index (0 default), if the gene tree input is a directory
