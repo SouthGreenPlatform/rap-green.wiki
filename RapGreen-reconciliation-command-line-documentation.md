@@ -16,26 +16,9 @@
 
                 The input gene tree file
 
-
-        -pipe
-
-                Activate this option if your taxa identifier contains pipes instead of underscores
-
-        -start starting_index
-
-                The starting index (0 default), if the gene tree input is a directory
-
-        -end ending_index
-
-                The ending exclusive index (directory size default), if the gene tree input is a directory
-
         -s species_tree_file
 
                 The input species tree file
-
-        -og gene_tree_file
-
-                The output tree file (annotated with duplications)
 
         -rerooted gene_tree_file
 
@@ -109,10 +92,26 @@
 
                 The weight of evolutionary distance in functional orthology scoring (0.0 for maximum weight, 1.0 for no weight, optional, default 0.10)
 
-### LESS USED OPTIONS:
+### CONFIDENTIAL OPTIONS:
 
         -invert
 
                 Activate this option if your taxa identifier is in front of the sequence identifier
 
-### DEPRECATED OPTIONS:
+        -pipe
+
+                Activate this option if your taxa identifier contains pipes instead of underscores
+
+        -start starting_index
+
+                The starting index (0 default), if the gene tree input is a directory
+
+        -end ending_index
+
+                The ending exclusive index (directory size default), if the gene tree input is a directory
+
+_### DEPRECATED OPTIONS:_
+
+        _-og gene_tree_file_
+
+                _The output tree file (annotated with duplications on the label)_
