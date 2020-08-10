@@ -20,21 +20,9 @@
 
                 The input species tree file
 
-        -rerooted gene_tree_file
-
-                The simple unannotated rerooted gene tree file
-
-        -rerootedSpecies gene_tree_file
-
-                The simple unannotated rerooted gene tree file, with only species on the leaf (for supertrees for example)
-
-        -phyloxml gene_tree_phyloxml_file
-
-                The output tree file (annotated with duplications) in phyloXML format
-
         -nhx gene_tree_nhx_file
 
-                The output tree file (annotated with duplications) in NHX format
+                The output tree file (annotated with duplications) in NHX format, strongly recommended
 
         -os species_tree_file
 
@@ -48,14 +36,6 @@
 
                 The output scoring statistic file
 
-        -outparalogous
-
-                Add outparalogous informations in stats file.
-
-        -prefix prefix taxa
-
-                A prefix to be translated to a specific taxa, in sequence name.
-
         -gt gene_threshold
 
                 The support threshold for gene tree branch collapse (optional, default 80.0)
@@ -67,6 +47,40 @@
         -pt polymorphism_threshold
 
                 The length depth threshold to deduce to polymorphism, allelism ... (optional, default 0.05)
+
+### CONFIDENTIAL OPTIONS:
+
+        -invert
+
+                Activate this option if your taxa identifier is in front of the sequence identifier
+
+        -pipe
+
+                Activate this option if your taxa identifier contains pipes instead of underscores
+
+        -start starting_index
+
+                The starting index (0 default), if the gene tree input is a directory
+
+        -end ending_index
+
+                The ending exclusive index (directory size default), if the gene tree input is a directory
+
+        -rerooted gene_tree_file
+
+                The simple unannotated rerooted gene tree file
+
+        -rerootedSpecies gene_tree_file
+
+                The simple unannotated rerooted gene tree file, with only species on the leaf (for supertrees for example)
+
+        -outparalogous
+
+                Add outparalogous informations in stats file
+
+        -prefix prefix taxa
+
+                A prefix to be translated to a specific taxa, in sequence name.
 
         -k k_level
 
@@ -92,26 +106,12 @@
 
                 The weight of evolutionary distance in functional orthology scoring (0.0 for maximum weight, 1.0 for no weight, optional, default 0.10)
 
-### CONFIDENTIAL OPTIONS:
+### DEPRECATED OPTIONS:
 
-        -invert
+        -og gene_tree_file
 
-                Activate this option if your taxa identifier is in front of the sequence identifier
+                The output tree file (annotated with duplications on the label)
 
-        -pipe
+        -phyloxml gene_tree_phyloxml_file
 
-                Activate this option if your taxa identifier contains pipes instead of underscores
-
-        -start starting_index
-
-                The starting index (0 default), if the gene tree input is a directory
-
-        -end ending_index
-
-                The ending exclusive index (directory size default), if the gene tree input is a directory
-
-_### DEPRECATED OPTIONS:_
-
-        _-og gene_tree_file_
-
-                _The output tree file (annotated with duplications on the label)_
+                The output tree file (annotated with duplications) in phyloXML format
