@@ -11,11 +11,27 @@
 
 ***
 
-### OPTIONS:
+### MAIN OPTIONS:
 
         -standard database_id species_tree_file gene_tree_file
 
                 The identifier of the database, the species tree file, the file containing all gene trees in NHX format.
+
+        -quiet
+
+	        Activate this option to turn off the default verbose mode
+
+        -config config_file
+
+        	Configuration file for this occurrence of the server, used to define example patterns available from the web interface, related to the database.
+
+        -port
+
+                The logical port that must be open, and will serve as communication network link for the web interface. 1666 by default.
+
+***
+
+### CONFIDENTIAL OPTIONS:
 
         -database database_id species_tree_file gene_tree_directory gene_tree_file
 
@@ -40,11 +56,3 @@
         -instantGenomicusPatternSearch species_tree_file gene_tree_file pattern outputCSV
 
         	 Alternate version to load a Genomicus tree file and the corresponding species tree file, then search the pattern locally, produce the output CSV and close de program.
-
-        -config config_file
-
-        	Configuration file for this occurrence of the server.
-
-        -quiet
-
-	        Activate this option to turn off the default verbose mode
