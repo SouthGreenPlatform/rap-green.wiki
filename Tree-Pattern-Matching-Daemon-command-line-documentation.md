@@ -1,13 +1,17 @@
 
-NAME:
+### NAME:
 
 	- Reconciliation Database Daemon v1.0 -
 
-SYNOPSIS:
+***
+
+### SYNOPSIS:
 
 	reconciliationdatabasedaemon [command args]
 
-OPTIONS:
+***
+
+### OPTIONS:
 
 -standard database_id species_tree_file gene_tree_file
 	The identifier of the database, the species tree file, the file containing all gene trees in NHX format.
