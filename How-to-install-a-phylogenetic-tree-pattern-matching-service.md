@@ -21,6 +21,8 @@ for the species at the leaves, and a
 for duplication/speciation nodes (duplication, yes or no). An example is provided in:
     `rap-green/example_files/phylo_tree_collection_example.nwk `
 
+* 
+
 ## Step 2: installation of the tree pattern editor
 
 * Download
