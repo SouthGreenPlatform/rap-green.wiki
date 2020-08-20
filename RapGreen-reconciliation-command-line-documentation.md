@@ -24,14 +24,6 @@
 
                 The output tree file (annotated with duplications) in NHX format, strongly recommended
 
-        -os species_tree_file
-
-                The output species tree file (limited to gene tree species)
-
-        -or reconciled_tree_file
-
-                The output reconciled tree file (consensus tree, with reductions and losses)
-
         -stats gene_tree_file
 
                 The output scoring statistic file
@@ -52,6 +44,13 @@
 
 ### CONFIDENTIAL OPTIONS:
 
+        -os species_tree_file
+
+                The output species tree file (limited to gene tree species)
+
+        -or reconciled_tree_file
+
+                The output reconciled tree file (consensus tree, with reductions and losses)
         -invert
 
                 Activate this option if your taxa identifier is in front of the sequence identifier
