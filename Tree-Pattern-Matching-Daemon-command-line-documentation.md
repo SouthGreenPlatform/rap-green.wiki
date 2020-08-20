@@ -25,9 +25,9 @@
 
         	Configuration file for this occurrence of the server, used to define example patterns available from the web interface, related to the database.
 
-        -port
+        -port port
 
-                The logical port that must be open, and will serve as communication network link for the web interface. 1666 by default.
+                The logical port that must be open, and will serve as communication network link for the web interface (default 1666).
 
 ***
 
