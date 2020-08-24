@@ -29,11 +29,11 @@ for duplication/speciation nodes (duplication, yes or no). An example is provide
 
 * Then, you can start the daemon. If you compiled your own version, use this command line:
 
-`nohup java -cp /[...]/rap-green rapgreen/ReconciliationDatabaseDaemon -standard myDatabase my_species_tree/nwk my_phylo_tree_collection.nwk &`
+`nohup java -cp /[...]/rap-green rapgreen/ReconciliationDatabaseDaemon -standard myDatabase my_species_tree.nwk my_phylo_tree_collection.nwk &`
 
 And if you use the .jar provided file:
 
-`nohup java -jar /[...]/RecDaemon.jar -standard myDatabase my_species_tree/nwk my_phylo_tree_collection.nwk &`
+`nohup java -jar /[...]/RecDaemon.jar -standard myDatabase my_species_tree.nwk my_phylo_tree_collection.nwk &`
 
 Please replace the
 `[...]`
