@@ -20,6 +20,8 @@ for the species at the leaves, and a
     `D=Y/N`
 for duplication/speciation nodes (duplication, yes or no). An example is provided in:
     `rap-green/example_files/phylo_tree_collection_example.nwk `
+    * The species tree is a simple Newick file, containing species names as labels. An example is provided in:
+    `rap-green/example_files/species_tree_example.nwk`
 
 * Then, 
 
