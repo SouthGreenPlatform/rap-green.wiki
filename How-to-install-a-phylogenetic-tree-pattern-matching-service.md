@@ -25,4 +25,6 @@ for duplication/speciation nodes (duplication, yes or no). An example is provide
 
 ## Step 2: installation of the tree pattern editor
 
-* Download
+* From your GitHub instance, copy the whole 
+`www/treepattern/`
+directory.
