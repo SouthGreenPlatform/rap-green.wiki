@@ -12,6 +12,10 @@ The pattern matching daemon is a Java process that load the phylogenetic tree co
 
 `javac rapgreen/*.java`
 
+Note that you can choose to directly use the 
+`bin/RecDaemon.jar`
+executable archive file if you have the same JDK version used to compile this available version, which is JDK8.
+
 
 * Prepare your files, one must contain the phylogenetic tree collection, and one must contain the species tree labeled with internal and terminal taxa.
     * The phylogenetic tree collection contains one tree per line, composed with the family identifier (any unique label) and the tree in NHX format. NHX zone must hold a 
@@ -23,7 +27,17 @@ for duplication/speciation nodes (duplication, yes or no). An example is provide
     * The species tree is a simple Newick file, containing species names as labels. An example is provided in:
     `rap-green/example_files/species_tree_example.nwk`
 
-* Then, 
+* Then, you can start the daemon. If you compiled your own version, use this command line:
+
+`nohup java -cp /[...]/rap-green rapgreen/ReconciliationDatabaseDaemon -standard myDatabase my_species_tree/nwk my_phylo_tree_collection.nwk &`
+
+And if you use the .jar provided file:
+
+`nohup java -jar /[...]/RecDaemon.jar -standard myDatabase my_species_tree/nwk my_phylo_tree_collection.nwk &`
+
+Please replace the
+`[...]`
+by the corresponding path, depending your working directories. 
 
 ## Step 2: installation of the tree pattern editor
 
