@@ -37,10 +37,16 @@ for duplication/speciation nodes (duplication, yes or no). An example is provide
 
     Please replace the
     `[...]`
-    by the corresponding path, depending your working directories. 
+    by the corresponding path, depending your working directories. The option
+ `-xmxXXXXm`
+    should be added with "XXXX" replaced by a nimber of MO for the RAM. If your tree collection is big (several ten of thousands), 8000MO or 16000MO could be required.
 
 ## Step 2: installation of the tree pattern editor
 
 * From your GitHub instance, copy the whole 
 `www/treepattern/`
 directory on your webserver, in a web accessible location.
+
+* Create the configuration file with the command: 
+`cp config_draft.php config.php`
+Then, edit the file, at least giving the server address where the daemon is running. It could be  
