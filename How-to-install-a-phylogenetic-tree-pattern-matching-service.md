@@ -21,10 +21,10 @@ for the species at the leaves, and a
 for duplication/speciation nodes (duplication, yes or no). An example is provided in:
     `rap-green/example_files/phylo_tree_collection_example.nwk `
 
-* 
+* Then, 
 
 ## Step 2: installation of the tree pattern editor
 
 * From your GitHub instance, copy the whole 
 `www/treepattern/`
-directory.
+directory on your webserver, in a web accessible location.
