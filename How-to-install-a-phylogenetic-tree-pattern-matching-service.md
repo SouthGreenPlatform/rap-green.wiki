@@ -49,4 +49,6 @@ directory on your webserver, in a web accessible location.
 
 * Create the configuration file with the command: 
 `cp config_draft.php config.php`
-Then, edit the file, at least giving the server address where the daemon is running. It could be  
+Then, edit the file, at least giving the server address where the daemon is running. It could be set to
+`localhost`
+or to a distant computing infrastructure. The port should correspond to the daemon running parameter (1666 by default).
