@@ -63,8 +63,7 @@ directory on your webserver, in a web accessible location.
 `cp config_draft.php config.php`
 You could then edit several parameters (for example the address linked to the leaves), but it is not mandatory.
 
-* Edit again the 
-* Create the configuration file with the command: 
+* Edit again the configuration file: 
 `config.php`
 file in the treepattern directory, and set the
 `$treedisplayaddress`
