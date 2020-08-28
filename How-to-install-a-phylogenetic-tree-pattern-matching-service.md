@@ -53,7 +53,7 @@ Then, edit the file, at least giving the server address where the daemon is runn
 `localhost`
 or to a distant computing infrastructure IP address. The port should correspond to the daemon running parameter (1666 by default).
 
-## Step : installation of the tree visualisator
+## Step 3 : installation of the tree visualisator
 
 * From your GitHub instance, copy the whole 
 `www/treedisplay/`
@@ -68,3 +68,5 @@ You could then edit several parameters (for example the address linked to the le
 file in the treepattern directory, and set the
 `$treedisplayaddress`
 to the http.s address you installed the treedisplay interface.
+
+## At this step, you should be able to search for patterns, starting from the treepattern web address.
