@@ -69,4 +69,4 @@ file in the treepattern directory, and set the
 `$treedisplayaddress`
 to the http.s address you installed the treedisplay interface.
 
-## At this step, you should be able to search for patterns, starting from the treepattern web address.
+### At this step, you should be able to search for patterns, starting from the treepattern web address.
