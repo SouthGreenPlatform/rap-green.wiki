@@ -4,4 +4,4 @@ You'll find the command lines documentation of the two main entry points of the 
 
 If you plan to:
 
-      * Install the tree pattern matching service on your own data, please follow [this tutorial](https://github.com/SouthGreenPlatform/rap-green/wiki/How-to-install-a-phylogenetic-tree-pattern-matching-service).
+* Install the tree pattern matching service on your own data, please follow [this tutorial](https://github.com/SouthGreenPlatform/rap-green/wiki/How-to-install-a-phylogenetic-tree-pattern-matching-service).
