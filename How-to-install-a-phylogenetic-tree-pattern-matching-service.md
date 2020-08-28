@@ -49,7 +49,7 @@ directory on your webserver, in a web accessible location.
 
 * Create the configuration file with the command: 
 `cp config_draft.php config.php`
-Then, edit the file, at least giving the server address where the daemon is running. It could be set to
+. Then, edit the file, at least giving the server address where the daemon is running. It could be set to
 `localhost`
 or to a distant computing infrastructure IP address. The port should correspond to the daemon running parameter (1666 by default).
 
@@ -61,7 +61,7 @@ directory on your webserver, in a web accessible location.
 
 * Create the configuration file with the command: 
 `cp config_draft.php config.php`
-You could then edit several parameters (for example the address linked to the leaves), but it is not mandatory.
+. You could then edit several parameters (for example the address linked to the leaves), but it is not mandatory.
 
 * Edit again the configuration file: 
 `config.php`
