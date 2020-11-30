@@ -4,7 +4,7 @@ You'll find the command lines documentation of the two main entry points of the 
 
 If you plan to:
 
-* Use RapGreen tree reconciler, in order to annote duplication and losses on a phylogenetic tree, please follow [this tutorial](https://github.com/SouthGreenPlatform/rap-green/wiki/How-to-install-a-phylogenetic-tree-pattern-matching-service).
+* Use RapGreen tree reconciler, in order to annote duplication and losses on a phylogenetic tree, please follow [this tutorial](https://github.com/SouthGreenPlatform/rap-green/wiki/How-to-use-RapGreen-to-reconcile-phylogenetic-trees).
 
 * Install the tree pattern matching service on your own data, please follow [this tutorial](https://github.com/SouthGreenPlatform/rap-green/wiki/How-to-install-a-phylogenetic-tree-pattern-matching-service).
 
