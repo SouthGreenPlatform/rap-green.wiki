@@ -9,3 +9,5 @@ If you plan to:
 * Install the tree pattern matching service on your own data, please follow [this tutorial](https://github.com/SouthGreenPlatform/rap-green/wiki/How-to-install-a-phylogenetic-tree-pattern-matching-service).
 
 * Install the tree display InTreeGreat [this tutorial](https://github.com/SouthGreenPlatform/rap-green/wiki/How-to-install-a-phylogenetic-tree-pattern-matching-service).
+
+The general API Java documentation of the RapGreen package is available [here](http://southgreenplatform.github.io/rap-green/javadoc/index.html).
