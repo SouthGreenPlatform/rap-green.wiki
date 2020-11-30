@@ -1,4 +1,4 @@
-## installation of the tree visualisator
+## Installation of the tree visualisator
 
 * From your GitHub instance, copy the whole 
 `www/treedisplay/`
