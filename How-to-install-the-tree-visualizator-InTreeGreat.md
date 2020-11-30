@@ -1,8 +1,12 @@
-## Installation of the tree visualisator
+First of all, download the whole package in your working directory:
+
+git clone https://github.com/SouthGreenPlatform/rap-green.git
+
+## Step 1 : Installation on the webserver
 
 * From your GitHub instance, copy the whole 
 `www/treedisplay/`
-directory on your webserver, in a web accessible location. 
+directory on your webserver, in a web accessible location. The Apache service must be installed on the webserver.
 
 * Create the configuration file with the command: 
 `cp config_draft.php config.php`
