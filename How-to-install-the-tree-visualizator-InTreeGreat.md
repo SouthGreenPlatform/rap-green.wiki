@@ -6,10 +6,10 @@ git clone https://github.com/SouthGreenPlatform/rap-green.git
 
 * From your GitHub instance, copy the whole 
 `www/treedisplay/`
-directory on your webserver, in a web accessible location. The Apache service must be installed on the webserver.
+directory on your webserver, in a web accessible location. The Apache service must be installed on the webserver (tested with Apache 2.4.12 and Tomcat 8.5.51).
 
 * Create the configuration file with the command: 
 `cp config_draft.php config.php`
 . You could then edit several parameters (for example the address linked to the leaves), but it is not mandatory.
 
-
+## Step 2 : upload
