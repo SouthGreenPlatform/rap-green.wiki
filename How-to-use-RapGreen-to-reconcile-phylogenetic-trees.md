@@ -17,3 +17,21 @@ In order to get correct executable file(s), you must:
 * Or you can choose to directly use the 
 `bin/RapGreen.jar`
 executable archive file if you have the same JDK version used to compile this available version, which is JDK8.
+
+## Step 2: format your input files 
+
+## Step 3: execute the RapGreen software on your data
+
+* If you compiled your own version, use this command line:
+
+    `java -cp /[...]/rap-green rapgreen/RapGreen -g my_gene_tree.nwk -s my_species_tree.nwk -nhx annotated_output_genetree.nwk &`
+
+* And if you use the .jar provided file:
+
+    `nohup java -jar /[...]/RecDaemon.jar -standard myDatabase my_species_tree.nwk my_phylo_tree_collection.nwk &`
+
+    Please replace the
+    `[...]`
+    by the corresponding path, depending your working directories. The option
+ `-xmxXXXXm`
+    should be added with "XXXX" replaced by a nimber of MO for the RAM. If your tree collection is big (several ten of thousands), 8000MO or 16000MO could be required.
