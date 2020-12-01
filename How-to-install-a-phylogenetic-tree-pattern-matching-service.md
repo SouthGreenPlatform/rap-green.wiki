@@ -53,7 +53,7 @@ directory on your webserver, in a web accessible location.
 `localhost`
 or to a distant computing infrastructure IP address. The port should correspond to the daemon running parameter (1666 by default).
 
-## Step 3 : installation of the tree visualisator
+## Step 3 : installation of the tree visualizator
 
 * From your GitHub instance, copy the whole 
 `www/treedisplay/`
