@@ -20,18 +20,28 @@ executable archive file if you have the same JDK version used to compile this av
 
 ## Step 2: format your input files 
 
+* Your gene tree can be a standard newick tree you can obtain using a software like PhyML or RaxML. Just be sure to add the species code of each sequence at the end of the label, separated with a 
+`_`
+character.
+
+* Your species tree must be a simple newick tree, with species codes as leaf labels.
+
+Example files are available:
+`example_files/example_unreconciled_tree.nwk`
+for the gene tree, and 
+`example_files/species_tree_example.nwk`
+for the species tree.
+
 ## Step 3: execute the RapGreen software on your data
 
 * If you compiled your own version, use this command line:
 
-    `java -cp /[...]/rap-green rapgreen/RapGreen -g my_gene_tree.nwk -s my_species_tree.nwk -nhx annotated_output_genetree.nwk &`
+    `java -cp /[...]/rap-green rapgreen/RapGreen -g my_gene_tree.nwk -s my_species_tree.nwk -nhx annotated_output_genetree.nwk`
 
 * And if you use the .jar provided file:
 
-    `nohup java -jar /[...]/RecDaemon.jar -standard myDatabase my_species_tree.nwk my_phylo_tree_collection.nwk &`
+    `nohup java -jar /[...]/RapGreen.jar -g my_gene_tree.nwk -s my_species_tree.nwk -nhx annotated_output_genetree.nwk`
 
     Please replace the
     `[...]`
-    by the corresponding path, depending your working directories. The option
- `-xmxXXXXm`
-    should be added with "XXXX" replaced by a nimber of MO for the RAM. If your tree collection is big (several ten of thousands), 8000MO or 16000MO could be required.
+    by the corresponding path, depending your working directories. 
