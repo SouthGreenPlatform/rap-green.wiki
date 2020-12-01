@@ -13,3 +13,14 @@ directory on your webserver, in a web accessible location. The Apache service mu
 . You could then edit several parameters (for example the address linked to the leaves), but it is not mandatory.
 
 ## Step 2 : upload
+
+Two methods are available to display a user chosen tree:
+
+* You can upload the tree using the "File" menu in the web interface
+
+* You can create a web formulary, fill a text field named and identified with the
+`hiddenfield`
+string, and then submit the formulary to the
+`index.php`
+file.
+
