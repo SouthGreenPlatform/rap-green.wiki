@@ -45,3 +45,4 @@ for the species tree.
     Please replace the
     `[...]`
     by the corresponding path, depending your working directories. 
+Several other options are available [here](https://github.com/SouthGreenPlatform/rap-green/wiki/RapGreen-reconciliation-command-line-documentation).
