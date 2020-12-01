@@ -24,3 +24,6 @@ string, and then submit the formulary to the
 `index.php`
 file.
 
+An example file is available in the deposit here:
+`example_files/example_colored_annotated_tree.nwk`
+, in the NHX format. NHX zones can contain several informations, like duplication events or branch colors.
