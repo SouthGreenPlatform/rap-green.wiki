@@ -6,7 +6,7 @@ First of all, download the whole package in your working directory:
 
 ## Step 1: compile the RapGreen reconciliation facilities 
 
-
+In order to get correct executable file(s), you must:
 
 * Compile the RapGreen java package (mostly tested in Java 8, but compatible with newer of older versions):
 
