@@ -6,7 +6,7 @@ Several TreePattern and InTreeGreat services are already in production, in diffe
 
 * A more sophisticated InTreeGreat example, including micro-syntenies, available [here](https://phylogeny.southgreen.fr/patterngeco/resultsDisplay.php?databank=viridiplantae_27_V2.1&targetgene=COCNU_HT001RO02_01PF21050.1&nbNeigbors=15).
 
-* A TreePattern service, on several green crops tree databases, available [here](http://phylogeny.southgreen.fr/treepattern/).
+* A TreePattern service, on several green crops tree databases, available [here](https://phylogeny.southgreen.fr/treepattern/index.php?databank=viridiplantae_27_V2.1).
 
 * A TreePattern service, included in the HOGENOM database (1,000,000 gene families), at the bottom of this [page](http://hogenom.univ-lyon1.fr/query).
 
