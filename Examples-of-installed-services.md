@@ -1,6 +1,6 @@
 Several TreePattern and InTreeGreat services are already in production, in different databases:
 
-* Simple example of InTreeGreat display, available [here](http://phylogeny.southgreen.fr/treedisplay/index.php?data=essai).
+* Simple example of InTreeGreat display, on a customed plant family, available [here](http://phylogeny.southgreen.fr/treedisplay/index.php?data=essai).
 
 * The nsLTPs family, including functional annotations, available [here](https://phylogeny.southgreen.fr/treedisplay/index.php?data=msdmind).
 
