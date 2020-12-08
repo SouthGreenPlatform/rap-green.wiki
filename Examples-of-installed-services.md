@@ -2,6 +2,8 @@ Several TreePattern and InTreeGreat services are already in production, in diffe
 
 * Simple example of InTreeGreat display, available [here](http://phylogeny.southgreen.fr/treedisplay/index.php?data=essai).
 
+* The nsLTPs family, including functional annotations, available [here](https://phylogeny.southgreen.fr/treedisplay/index.php?data=msdmind).
+
 * A more sophisticated InTreeGreat example, including micro-syntenies, available [here](https://phylogeny.southgreen.fr/patterngeco/resultsDisplay.php?databank=viridiplantae_27_V2.1&targetgene=COCNU_HT001RO02_01PF21050.1&nbNeigbors=15).
 
 * A TreePattern service, on several green crops tree databases, available [here](http://phylogeny.southgreen.fr/treepattern/).
