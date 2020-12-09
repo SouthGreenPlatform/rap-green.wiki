@@ -11,3 +11,5 @@ Several TreePattern and InTreeGreat services are already in production, in diffe
 * A TreePattern service, included in the HOGENOM database (1,000,000 gene families), at the bottom of this [page](http://hogenom.univ-lyon1.fr/query).
 
 * A TreePattern service, included in the GreenPhyl5 database, available [here](https://www.greenphyl.org/cgi-bin/treepattern.cgi).
+
+*A TreePattern service, included in the Grass GenomeHUB, is available [here](https://grass-genome-hub.southgreen.fr/phylogeny).
