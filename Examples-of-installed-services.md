@@ -1,6 +1,6 @@
 Several TreePattern and InTreeGreat services are already in production, in different databases:
 
-* A TreePattern service, included in the GreenPhylDB5 database, available [here](https://www.greenphyl.org/cgi-bin/treepattern.cgi).
+* A TreePattern service, embedded in the GreenPhylDB5 database, available [here](https://www.greenphyl.org/cgi-bin/treepattern.cgi).
 
 <img src="https://southgreenplatform.github.io/rap-green/images/capture_greenphyl.png" width="600">
 
