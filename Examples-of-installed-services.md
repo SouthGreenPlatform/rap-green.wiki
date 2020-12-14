@@ -16,6 +16,8 @@ Several TreePattern and InTreeGreat services are already in production, in diffe
 
 * Simple example of InTreeGreat display, on a customed plant family, available [here](http://phylogeny.southgreen.fr/treedisplay/index.php?data=essai).
 
+<img src="https://southgreenplatform.github.io/rap-green/images/capture_itg.png" width="600">
+
 * The nsLTPs family, including functional annotations, available [here](https://phylogeny.southgreen.fr/treedisplay/index.php?data=msdmind).
 
 * A more sophisticated InTreeGreat example, including micro-syntenies (in collaboration with [Genomicus](https://www.genomicus.biologie.ens.fr/genomicus-100.01/cgi-bin/search.pl) team), available [here](https://phylogeny.southgreen.fr/patterngeco/resultsDisplay.php?databank=viridiplantae_27_V2.1&targetgene=COCNU_HT001RO02_01PF21050.1&nbNeigbors=15).
