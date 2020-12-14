@@ -3,7 +3,7 @@ Several TreePattern and InTreeGreat services are already in production, in diffe
 * A TreePattern service, on several green crops tree databases, available [here](https://phylogeny.southgreen.fr/treepattern/index.php?databank=viridiplantae_27_V2.1).
 
 * A TreePattern service, included in the GreenPhylDB5 database, available [here](https://www.greenphyl.org/cgi-bin/treepattern.cgi).
-<img src="http://southgreenplatform.github.io/rap-green/images/capture_greenphyl.PNG" height="350px"><img src="http://southgreenplatform.github.io/rap-green/images/capture_greenphyl2.PNG" height="120px">
+<img src="http://southgreenplatform.github.io/rap-green/images/capture_greenphyl.PNG" height="350px"><img src="http://southgreenplatform.github.io/rap-green/images/capture_greenphyl2.PNG" height="200px">
 
 * A TreePattern service, included in the Grass Genome Hub, is available [here](https://grass-genome-hub.southgreen.fr/phylogeny).
 
