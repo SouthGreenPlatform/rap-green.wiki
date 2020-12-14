@@ -36,7 +36,7 @@ is quite prospective corresponds to the number of leaves under the last common a
 
 * The next item
 `ORTHO`
- is true if the two considered genes have diverged after a speciation event.
+ is true if the two considered genes have diverged after a speciation event. (orthologs)
 
 * The next item
 `ULTRAP`
@@ -46,6 +46,8 @@ is quite prospective corresponds to the number of leaves under the last common a
 `GENE2`
  is the second gene of the pair.
 
-* The next item
+* The last item
 `FSCORE`
 is a prospective score, tending to estimate the functional conservation between the two genes under consideration. It is initialized at 1 (perfect conservation), and is multiplied by a fixed factor for each type of event separating the two genes, and a factor weighted by the total evolutionary distance.
+
+NB: genes that are neither orthologous nor ultraparalogous are simply paralogous.
