@@ -8,7 +8,7 @@ Several TreePattern and InTreeGreat services are already in production, in diffe
 
 ![Results visualizator of a tree pattern match in HOGENOM](http://southgreenplatform.github.io/rap-green/images/capture_ggh.PNG)
 
-* A TreePattern service, included in the HOGENOM 7 database (1,000,000 gene families), at the bottom of this [page](http://hogenom.univ-lyon1.fr/query).
+* A TreePattern service, included in the HOGENOM 7 database (1,000,000 gene families, results displayed by a specific HOGENOM visualizator), at the bottom of this [page](http://hogenom.univ-lyon1.fr/query).
 
 ![Results visualizator of a tree pattern match in HOGENOM](http://southgreenplatform.github.io/rap-green/images/capture_hogenom.PNG)
 
