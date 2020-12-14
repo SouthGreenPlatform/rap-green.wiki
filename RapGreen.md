@@ -12,4 +12,4 @@ If you plan to:
 
 The general API Java documentation of the RapGreen package is available [here](http://southgreenplatform.github.io/rap-green/javadoc/index.html).
 
-Some example links of different installed systems are available [here](https://github.com/SouthGreenPlatform/rap-green/wiki/Examples-of-installed-services).
+RapGreen is used by several systems and platforms. Some examples are available [here](https://github.com/SouthGreenPlatform/rap-green/wiki/Examples-of-installed-services).
