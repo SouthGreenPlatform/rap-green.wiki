@@ -6,8 +6,7 @@ https://github.com/SouthGreenPlatform/rap-green/blob/master/example_files/exampl
 
 Each line describes a gene pair relationships, as follows:
 
-*  
-`GENE1`
+*  `GENE1`
 and
 `GENE2`
  are the identifiers of each gene of the considered pair.
