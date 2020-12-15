@@ -30,12 +30,12 @@ corresponds to the number of leaves under the last common ancestor of the consid
  is the number of recent duplications between the two genes of the same species. It is not counted as an intersection duplication but is in fact an intersection duplication with only one species under the duplication node.
 
 * `ORTHO`
- is true if the two considered genes have diverged after a speciation event. (orthologs)
+ is true if the two considered genes have diverged after a speciation event. (ie. orthologs)
 
 * `ULTRAP`
- is true if the two considered genes have diverged after a recent duplication (ultraparalogs).
+ is true if the two considered genes have diverged after a recent duplication (ie. ultraparalogs or inparalogs).
 
 * `FSCORE`
-is a prospective score, tending to estimate the functional conservation between the two genes under consideration. It is initialized at 1 (perfect conservation), and is multiplied by a fixed factor for each type of event separating the two genes, and a factor weighted by the total evolutionary distance.
+(experimental), intends to estimate the functional conservation between the two genes under consideration. It is initialized at 1 (functional equivalence), and is multiplied by a fixed factor for each type of event separating the two genes, and a factor weighted by the total evolutionary distance.
 
 NB: genes that are neither orthologous nor ultraparalogous are simply paralogous.
