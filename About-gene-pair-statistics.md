@@ -11,13 +11,11 @@ and
 `GENE2`
  are the identifiers of each gene of the considered pair.
 
-* The second item
-`kVALUE`
-is quite prospective corresponds to the number of leaves under the last common ancestor of the considered gene pair.
+* `kVALUE`
+corresponds to the number of leaves under the last common ancestor of the considered gene pair.
 
-* The next item
-`DIST`
- corresponds to the total evolutive distance between the two genes, estimated using the sum of all branch lengths between them.
+* `DIST`
+ corresponds to the total evolutive distance between the two genes, calculated using the sum of all branch lengths between them.
 
 * The next item
 `SPEC`
