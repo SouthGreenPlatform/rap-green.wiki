@@ -1,12 +1,4 @@
-Welcome to the rap-green wiki!
-
-## Please cite:
-
-**Tree pattern matching in phylogenetic trees: automatic search for orthologs or paralogs in homologous gene sequence databases** 
-_Jean-François Dufayard, Laurent Duret, Simon Penel, Manolo Gouy, François Rechenmann, Guy Perrière_
-Bioinformatics, Volume 21, Issue 11, , Pages 2596–2603, https://doi.org/10.1093/bioinformatics/bti325
-
-You'll find the command lines documentation of the two main entry points of the RapGreen Java package, and tutorials to install the main webservices : the tree pattern matching, and the tree viewer.
+## Welcome to the rap-green wiki!
 
 If you plan to:
 
@@ -19,3 +11,11 @@ If you plan to:
 The general API Java documentation of the RapGreen package is available [here](http://southgreenplatform.github.io/rap-green/javadoc/index.html).
 
 RapGreen is used by several systems and platforms. Some examples are available [here](https://github.com/SouthGreenPlatform/rap-green/wiki/Examples-of-installed-services).
+
+## Please cite:
+
+**Tree pattern matching in phylogenetic trees: automatic search for orthologs or paralogs in homologous gene sequence databases** 
+_Jean-François Dufayard, Laurent Duret, Simon Penel, Manolo Gouy, François Rechenmann, Guy Perrière_
+Bioinformatics, Volume 21, Issue 11, , Pages 2596–2603, https://doi.org/10.1093/bioinformatics/bti325
+
+You'll find the command lines documentation of the two main entry points of the RapGreen Java package, and tutorials to install the main webservices : the tree pattern matching, and the tree viewer.
