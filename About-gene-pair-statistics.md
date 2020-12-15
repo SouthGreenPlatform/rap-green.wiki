@@ -24,7 +24,7 @@ corresponds to the number of leaves under the last common ancestor of the consid
  is the number of topological duplications between the two genes. A topological duplication is inferred in a node G of the gene tree by an incongruence between the species tree and the gene tree on G. G must not have any redundancy of species represented under its two sons.
 
 * `I-DUP`
- is the number of intersection duplication between the two genes. An intersection duplication is inferred in a node G of the gene tree a redundancy of species represented under its two sons.
+ is the number of intersection duplication between the two genes. An intersection duplication is inferred in a node G when species redundancy between its two sons is found.
 
 * `U-DUP`
  is the number of recent duplication between the two genes. An recent duplication specific to one species. It is not counted as an intersection duplication, but is in fact an intersection duplication with only one species represented under the duplication node.
