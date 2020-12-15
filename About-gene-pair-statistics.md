@@ -17,32 +17,25 @@ corresponds to the number of leaves under the last common ancestor of the consid
 * `DIST`
  corresponds to the total evolutive distance between the two genes, calculated using the sum of all branch lengths between them.
 
-* The next item
-`SPEC`
+* `SPEC`
  is the number of speciation nodes between the two genes.
 
-* The next item
-`T-DUP`
- is the number of topological duplication between the two genes. A topological duplication is inferred in a node G of the gene tree by an incongruence between the species tree and the gene tree on G. G must not have any redundancy of species represented under its two sons.
+* `T-DUP`
+ is the number of topological duplications between the two genes. A topological duplication is inferred in a node G of the gene tree by an incongruence between the species tree and the gene tree on G. G must not have any redundancy of species represented under its two sons.
 
-* The next item
-`I-DUP`
+* `I-DUP`
  is the number of intersection duplication between the two genes. An intersection duplication is inferred in a node G of the gene tree a redundancy of species represented under its two sons.
 
-* The next item
-`U-DUP`
+* `U-DUP`
  is the number of recent duplication between the two genes. An recent duplication specific to one species. It is not counted as an intersection duplication, but is in fact an intersection duplication with only one species represented under the duplication node.
 
-* The next item
-`ORTHO`
+* `ORTHO`
  is true if the two considered genes have diverged after a speciation event. (orthologs)
 
-* The next item
-`ULTRAP`
+* `ULTRAP`
  is true if the two considered genes have diverged after a recent duplication (ultraparalogs).
 
-* The last item
-`FSCORE`
+* `FSCORE`
 is a prospective score, tending to estimate the functional conservation between the two genes under consideration. It is initialized at 1 (perfect conservation), and is multiplied by a fixed factor for each type of event separating the two genes, and a factor weighted by the total evolutionary distance.
 
 NB: genes that are neither orthologous nor ultraparalogous are simply paralogous.
