@@ -4,11 +4,13 @@ Tree reconciliation with RapGreen produces a rooted and annotated tree, but also
 
 https://github.com/SouthGreenPlatform/rap-green/blob/master/example_files/example_rapgreen_statistics.tsv
 
-Each line describes a gene pair relashionship, as follows:
+Each line describes a gene pair relationships, as follows:
 
-* The first item
+*  
 `GENE1`
- is the first gene of the pair.
+and
+`GENE2`
+ are the identifiers of each gene of the considered pair.
 
 * The second item
 `kVALUE`
@@ -41,10 +43,6 @@ is quite prospective corresponds to the number of leaves under the last common a
 * The next item
 `ULTRAP`
  is true if the two considered genes have diverged after a recent duplication (ultraparalogs).
-
-* The next item
-`GENE2`
- is the second gene of the pair.
 
 * The last item
 `FSCORE`
