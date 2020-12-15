@@ -18,7 +18,7 @@ Several TreePattern and InTreeGreat services are already in production, in diffe
 
 <img src="https://southgreenplatform.github.io/rap-green/images/capture_itg.PNG" width="600">
 
-* The nsLTPs family, including functional annotations, available [here](https://phylogeny.southgreen.fr/treedisplay/index.php?data=msdmind).
+* The nsLTPs family (thanks to MSD-Mind project, ANR Genoplant), including functional annotations, available [here](https://phylogeny.southgreen.fr/treedisplay/index.php?data=msdmind).
 
 <img src="https://southgreenplatform.github.io/rap-green/images/capture_msdmind.png">
 
