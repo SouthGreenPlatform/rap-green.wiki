@@ -27,7 +27,7 @@ corresponds to the number of leaves under the last common ancestor of the consid
  is the number of intersection duplication between the two genes. An intersection duplication is inferred in a node G when species redundancy between its two sons is found.
 
 * `U-DUP`
- is the number of recent duplication between the two genes. An recent duplication specific to one species. It is not counted as an intersection duplication, but is in fact an intersection duplication with only one species represented under the duplication node.
+ is the number of recent duplications between the two genes of the same species. It is not counted as an intersection duplication but is in fact an intersection duplication with only one species under the duplication node.
 
 * `ORTHO`
  is true if the two considered genes have diverged after a speciation event. (orthologs)
