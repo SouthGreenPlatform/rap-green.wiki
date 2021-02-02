@@ -36,11 +36,11 @@ for the species tree.
 
 * If you compiled your own version, use this command line:
 
-    `java -cp /[...]/rap-green rapgreen/RapGreen -g my_gene_tree.nwk -s my_species_tree.nwk -nhx annotated_output_genetree.nwk`
+    `java -cp /[...]/rap-green rapgreen/RapGreen -g example_unreconciled_tree.nwk -s species_tree_example.nwk -nhx annotated_output_genetree.nwk`
 
 * And if you use the .jar provided file:
 
-    `nohup java -jar /[...]/RapGreen.jar -g my_gene_tree.nwk -s my_species_tree.nwk -nhx annotated_output_genetree.nwk`
+    `nohup java -jar /[...]/RapGreen.jar -g example_unreconciled_tree.nwk -s species_tree_example.nwk -nhx annotated_output_genetree.nwk`
 
     Please replace the
     `[...]`
