@@ -73,4 +73,8 @@ file in the treepattern directory, and set the
 `$treedisplayaddress`
 to the http.s address you installed the treedisplay interface.
 
+* Create the CSS file with the command:
+`cp treedisplay_draft.css treedisplay.css`
+. that you can edit at will to change the look and feel.
+
 ### At this step, you should be able to search for patterns, starting from the treepattern web address.
