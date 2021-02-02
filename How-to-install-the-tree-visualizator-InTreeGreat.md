@@ -12,6 +12,10 @@ directory on your webserver, in a web accessible location. The Apache service mu
 `cp config_draft.php config.php`
 . You could then edit several parameters (for example the address linked to the leaves), but it is not mandatory.
 
+* Create the CSS file with the command:
+`cp treedisplay_draft.css treedisplay.css`
+. that you can edit at will to change the look and feel.
+
 ## Step 2 : upload
 
 Two methods are available to display a user chosen tree:
