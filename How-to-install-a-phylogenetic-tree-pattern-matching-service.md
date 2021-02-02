@@ -53,6 +53,10 @@ directory on your webserver, in a web accessible location.
 `localhost`
 or to a distant computing infrastructure IP address. The port should correspond to the daemon running parameter (1666 by default).
 
+* Create the CSS file with the command:
+`cp treepattern_draft.css treepattern.css`
+. that you can edit at will to change the look and feel.
+
 ## Step 3 : installation of the tree visualizator
 
 * From your GitHub instance, copy the whole 
