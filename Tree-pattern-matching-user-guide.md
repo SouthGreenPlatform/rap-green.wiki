@@ -1,4 +1,4 @@
-# Tree pattern matching documentation
+# Tree pattern matching user guide
 
 ## Overview
 
