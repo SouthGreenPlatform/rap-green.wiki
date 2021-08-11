@@ -37,3 +37,14 @@ _Pattern to search super-orthologous gene pairs between Arabidopsis thaliana and
 *  no speciations tool: constraints the path in the phylogenetic tree, corresponding to the pattern branch, to contain only duplications or transfers.
 
 *  no constraints tool: remove any constraints in the path in the phylogenetic tree.
+
+## More sophisticated pattern
+
+![](https://raw.githubusercontent.com/SouthGreenPlatform/rap-green/gh-pages/images/sophisticated_pattern.PNG)
+
+_**Figure 5 :**_
+_Pattern to detect losses in fabids after a rosid specific duplication. This pattern can be built only for reconciled databanks (at least with duplications, blues squares in the lower tree). (A) is the correspondance from the pattern duplication node to the result duplication node in the phylogenetic tree, this node must be a speciation. (B) this subpart of the tree must contain only rosids. (C) this subpart of the tree must contain only rosids that are not fabids._
+
+*  Turns any leaf or node into a duplication node.
+
+*  Turns any leaf or node into a transfer node. Clicking several time on a transfer node allows to choose the sens of the transfer, or to let it undetermined.
