@@ -20,3 +20,7 @@ _Simple pattern to search mouse/human gene pairs from strict primates/rodents cl
 
 * Taxon/cardinality tool: permits to allow or forbid some taxonomic group in a leaf or in a part of the tree. If nothing is annotated, anything is allowed.
 
+![](https://raw.githubusercontent.com/SouthGreenPlatform/rap-green/gh-pages/images/taxa_menu.PNG)
+
+_**Figure 3:**_
+_When using taxon/cardinality tools, a popup appears allowing to choose constraints about taxonomic representation at a leaf or in a part of the tree. It is also possible to control a range for the number of sequences represented under a specific node._
