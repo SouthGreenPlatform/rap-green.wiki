@@ -15,3 +15,8 @@ Every tool will be described throw examples, from the simplest pattern to more s
 
 _**Figure 2 :**_
 _Simple pattern to search mouse/human gene pairs from strict primates/rodents clades. This pattern can be built even for unreconciled tree databanks. (A) is the simple correspondance from the pattern node to the result node in the phylogenetic tree. (B) the mouse side must contain only rodent sequences. (C) the human side must contain only primate sequences._
+
+* Speciation/node tool: turns any leaf or node into a speciation or an untyped node for NR databanks.
+
+* Taxon/cardinality tool: permits to allow or forbid some taxonomic group in a leaf or in a part of the tree. If nothing is annotated, anything is allowed.
+
