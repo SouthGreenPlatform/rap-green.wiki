@@ -10,3 +10,8 @@ _**Figure 1 :**_
 _Tool bar depends of the chosen databank. Tools are all available for DTL banks (reconciled with duplication, transfer and losses), and are minimum for not reconciled (NR) ones._
 
 Every tool will be described throw examples, from the simplest pattern to more sophisticated ones. Some tools can have slightly different effects depending of which type is the explored databank (NR, DL or DTL).
+
+## Simple pattern
+
+_**Figure 2 :** _
+_Simple pattern to search mouse/human gene pairs from strict primates/rodents clades. This pattern can be built even for unreconciled tree databanks. (A) is the simple correspondance from the pattern node to the result node in the phylogenetic tree. (B) the mouse side must contain only rodent sequences. (C) the human side must contain only primate sequences._
