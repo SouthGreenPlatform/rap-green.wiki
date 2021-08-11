@@ -45,6 +45,6 @@ _Pattern to search super-orthologous gene pairs between Arabidopsis thaliana and
 _**Figure 5 :**_
 _Pattern to detect losses in fabids after a rosid specific duplication. This pattern can be built only for reconciled databanks (at least with duplications, blues squares in the lower tree). (A) is the correspondance from the pattern duplication node to the result duplication node in the phylogenetic tree, this node must be a speciation. (B) this subpart of the tree must contain only rosids. (C) this subpart of the tree must contain only rosids that are not fabids._
 
-*  Turns any leaf or node into a duplication node.
+*  Duplication tool: Turns any leaf or node into a duplication node.
 
-*  Turns any leaf or node into a transfer node. Clicking several time on a transfer node allows to choose the sens of the transfer, or to let it undetermined.
+*  Transfert tool: Turns any leaf or node into a transfer node. Clicking several time on a transfer node allows to choose the sens of the transfer, or to let it undetermined. The databank must be reconciled using the DTL model.
