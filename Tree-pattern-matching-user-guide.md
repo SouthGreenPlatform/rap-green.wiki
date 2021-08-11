@@ -6,4 +6,4 @@ The main principle of tree pattern matching is to define an evolutionary scenari
 
 ![](https://raw.githubusercontent.com/SouthGreenPlatform/rap-green/gh-pages/images/menu_treepattern.png)
 
-**Figure 1 : **Tool bar depends of the chosen databank. Tools are all available for DTL banks (reconciled with duplication, transfer and losses), and are minimum for not reconciled (NR) ones.
+**Figure 1 :**Tool bar depends of the chosen databank. Tools are all available for DTL banks (reconciled with duplication, transfer and losses), and are minimum for not reconciled (NR) ones.
