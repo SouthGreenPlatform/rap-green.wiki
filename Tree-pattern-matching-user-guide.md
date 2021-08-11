@@ -11,5 +11,7 @@ Every tool will be described throw examples, from the simplest pattern to more s
 
 ## Simple pattern
 
+![](https://raw.githubusercontent.com/SouthGreenPlatform/rap-green/gh-pages/images/simple_pattern.PNG)
+
 _**Figure 2 :**_
 _Simple pattern to search mouse/human gene pairs from strict primates/rodents clades. This pattern can be built even for unreconciled tree databanks. (A) is the simple correspondance from the pattern node to the result node in the phylogenetic tree. (B) the mouse side must contain only rodent sequences. (C) the human side must contain only primate sequences._
