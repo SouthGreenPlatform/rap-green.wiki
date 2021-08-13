@@ -13,3 +13,5 @@
 * Then you can click on either of the three sequences, to be redirected on the corresponding GreenPhylDB webpage. 
 
 * On the GreenPhylDB page, you can display the proteic domains, and observe the same diversity that is displayed on the figure, clicking on the domain pattern tab.
+
+* Finally, going back to the result list, you can click on the « full results » link, download the CSV, and display it on any spreadsheet program. 
