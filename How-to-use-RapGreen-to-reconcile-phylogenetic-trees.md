@@ -1,4 +1,6 @@
-RapGreen is a very versatile Java package, to manipulate et annotate phylogenetic trees. The main usage of this package remains to reconcile phylogenetic trees with the corresponding species tree.
+RapGreen is a very versatile Java package, to manipulate et annotate phylogenetic trees. 
+
+The main usage of this package remains to reconcile phylogenetic trees with the corresponding species tree. The tree reconciliation algorithm implemented in RapGreen is a simple reimplementation of the former version implemented in [RAP](http://pbil.univ-lyon1.fr/software/RAP/RAP.htm). It is based on a parsimony method : it predicts duplications minimizing their number, allowing badly supported branches to be collapsed in the phylogenetic trees and in the species tree. Tree reconciliation also allows the tree rooting minimizing the number of predicted duplications and losses. 
 
 First of all, download the whole package in your working directory:
 
