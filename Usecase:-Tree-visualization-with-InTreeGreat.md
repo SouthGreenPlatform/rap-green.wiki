@@ -10,4 +10,4 @@
 
 * Open the « Annote branches » menu, and i) « annote all types » to collapse tree parts containing proteins that are annotated by types ; ii) choose the « color » option and iii) click on « annote all types » again in order to color the collapsed parts with colors corresponding to types. You are now in the « D » part of the figure: the compact view.
 
-* Open the « Annote leaves » menu, and in the first section of the menu, choose « Word: Leaf ; Color: Green » then validate. Then « Word: root ; Color: Brown »
+* Open the « Annote leaves » menu, and in the first section of the menu, choose « Word: Leaf ; Color: Green » then validate. Then « Word: Root ; Color: Brown », « Word: Flower ; Color: Blue » and « Word: Seed ; Color: Orange ».
