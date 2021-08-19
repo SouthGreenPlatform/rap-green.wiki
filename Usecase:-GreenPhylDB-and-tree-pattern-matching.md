@@ -8,7 +8,7 @@
 
 * Then click on « search pattern ». In the result list, click on the « GP000072 » family (the third in the list).
 
-* Scroll down in the tree in order to retrieve the sequences displayed in the figure (or search them using the functionality of your web browser).
+* Scroll down in the tree in order to retrieve the sequences displayed in the figure (or search on of  them, i.e HORVU5Hr1G004510.1,  using the functionality of your web browser).
 
 * Then you can click on either of the three sequences, to be redirected on the corresponding GreenPhylDB webpage. 
 
