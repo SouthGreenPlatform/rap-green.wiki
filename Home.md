@@ -16,7 +16,9 @@ RapGreen is used by several systems and platforms. Some examples are available [
 
 ## Please cite:
 
-**More recent version soon available**
+**RapGreen, an interactive software and web package to explore and analyze phylogenetic trees**
+_Jean-François Dufayard, Stéphanie Bocs, Valentin Guignon, Delphine Larivière, Alexandra Louis, Nicolas Oubda, Mathieu Rouard, Manuel Ruiz, Frédéric de Lamotte_
+NAR Genomics and Bioinformatics 3 (3), lqab088
 
 **Tree pattern matching in phylogenetic trees: automatic search for orthologs or paralogs in homologous gene sequence databases** 
 _Jean-François Dufayard, Laurent Duret, Simon Penel, Manolo Gouy, François Rechenmann, Guy Perrière_
